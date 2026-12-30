@@ -5,7 +5,7 @@ An interactive Power BI dashboard designed to analyze the data job market. It pr
 
 ## Dashboard Preview
 
-![Data Jobs Dashboard](Screenshots/Dashboard_Preview.jpj)
+![Data Jobs Dashboard](Screenshots/Dashboard_Preview.jpg)
 
 ## Key Metrics
 - **Total Job Count:** 407.21K
