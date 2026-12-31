@@ -66,7 +66,6 @@ Selecting a role (e.g., **Data Analyst** with **113K** postings, **$90K** median
 
 ## 📸 Screenshots
 
-*(Replace the filenames below with the exact names inside your `Screenshots/` folder)*
 
 ### 1. Overview Dashboard (All Jobs)
 ![Dashboard Overview](Screenshots/level1_overview.png)
